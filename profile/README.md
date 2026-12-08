@@ -1,4 +1,4 @@
-![logo](../images/trimtech-logo-banner.png)
+![logo](../images/kutia-banner.png)
 
 🌐 Language: [English](./README.md) | [Português do Brasil](./README.pt-BR.md)
 
