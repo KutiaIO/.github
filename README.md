@@ -2,7 +2,7 @@
 
 🌐 Language: [English](README.md) | [Português do Brasil](README.pt-BR.md)
 
-**TrimTechBR** is a collaborative GitHub organization created by **Henderson Andrade** and **Henrique Mizael** to share personal, open-source and community-driven technology projects.
+**Kutia** is a collaborative GitHub organization created by **Henderson Andrade** and **Henrique Mizael** to share personal, open-source and community-driven technology projects.
 
 The main goal of TrimTechBR is to build and publish practical solutions focused on cloud architecture, infrastructure automation, DevOps, Infrastructure as Code, observability, governance and modern IT operations.
 This organization is a space for experimentation, collaboration and knowledge sharing, bringing together real-world experience from cloud and infrastructure architecture.
