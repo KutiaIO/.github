@@ -1,85 +1,30 @@
-![logo](../images/kutia-banner.png)
+![Kutia](../images/kutia-banner.png)
 
 🌐 Language: [English](./README.md) | [Português do Brasil](./README.pt-BR.md)
 
-**Kutia.io** is a collaborative GitHub organization created by **Henderson Andrade** and **Henrique Mizael** to share personal, open-source and community-driven technology projects.
+**Kutia** builds software for people who run Kubernetes and Azure, based on what we use every day in production.
 
-The main goal of Kutia.io is to build and publish practical solutions focused on cloud architecture, infrastructure automation, DevOps, Infrastructure as Code, observability, governance and modern IT operations.
-This organization is a space for experimentation, collaboration and knowledge sharing, bringing together real-world experience from cloud and infrastructure architecture.
+[Website](https://kutia.io/en/) · [Blog](https://kutia.io/en/blog/) · [contato@kutia.io](mailto:contato@kutia.io)
 
-## Focus Areas
+## Open source
 
-- Microsoft Azure
-- Cloud Architecture
-- Infrastructure as Code
-- DevOps and CI/CD
-- Terraform and Terragrunt
-- PowerShell automation
-- Bicep and ARM templates
-- Kubernetes and GitOps
-- Multi-cloud practices
-- Microsoft 365 and cloud operations
-- Observability and governance
+| Project | What it does |
+| --- | --- |
+| [ArgoCD Doctor](https://github.com/KutiaIO/argocd-doctor) | Finds out why your Argo CD is slow, with the evidence and a suggested fix. [Docs](https://kutiaio.github.io/argocd-doctor/) |
+| [Azure Estate Report](https://github.com/KutiaIO/azure-estate-report) | Documents your whole Azure environment in one offline report, with Excel and PDF. [Docs](https://kutia.io/azure-estate-report/) |
+| [Azure Observability Report](https://github.com/KutiaIO/azure-observability-report) | Shows which Azure resources and machines send no logs or metrics. [Docs](https://kutia.io/azure-observability-report/) |
 
-## Projects
+They only read your environment, use the access that you already have, and have no telemetry.
 
-The repositories in this organization are usually focused on:
+## Kockpit
 
-- Azure automation scripts
-- Infrastructure as Code examples
-- Cloud governance utilities
-- Observability and monitoring tools
-- DevOps pipeline templates
-- Architecture reference implementations
-- Technical labs and proof-of-concept solutions
+[Kockpit](https://kutia.io/en/kockpit/) is our desktop IDE for Kubernetes. It shows the cluster as easy-to-read hierarchies and tells you where every object came from. It is free to start.
 
-## About Us
+## Who we are
 
-### Henderson Andrade
+- **Henderson Andrade** ([@hendersonandrade](https://github.com/hendersonandrade)): Microsoft Azure, DevOps, infrastructure as code, Microsoft 365 and PowerShell automation.
+- **Henrique Mizael** ([@hmizael](https://github.com/hmizael)): cloud, DevOps, Kubernetes, GitOps and infrastructure as code.
 
-Cloud Architect and Cloud Engineer focused on Microsoft Azure, DevOps, Infrastructure as Code, Terraform, Microsoft 365 and automation.
-Henderson is interested in collaborating on PowerShell scripts, ARM templates, Terraform, pipelines, Bicep and cloud architecture projects.
+## Take part
 
-- GitHub: [@hendersonandrade](https://github.com/hendersonandrade)
-- Azure DevOps: [dev.azure.com/hendersonandrade](https://dev.azure.com/hendersonandrade/)
-- Email / Microsoft Teams: hendersonandrade@outlook.com.br
-
-### Henrique Mizael
-
-Cloud and Infrastructure Architect based in Brasília, Brazil.
-Henrique is constantly learning and currently focused on Kubernetes, GitOps, Infrastructure as Code, multi-cloud environments and modern infrastructure practices.
-He is open to collaborating on Infrastructure as Code projects.
-
-- GitHub: [@hmizael](https://github.com/hmizael)
-- Email: hmizael@gmail.com
-
-## Skills and Technologies
-
-Some of the technologies and tools we work with include:
-
-- Azure
-- Terraform
-- Terragrunt
-- PowerShell
-- Ansible
-- Docker
-- Git
-- Kubernetes
-- GitOps
-- Office 365
-- Exchange Server
-- Skype for Business
-- Azure DevOps
-- CI/CD pipelines
-- Bicep
-- ARM templates
-
-## Purpose
-
-Kutia.io was created to share practical technical content, reusable solutions and real-world examples that can help cloud engineers, architects, DevOps professionals and infrastructure teams.
-We believe in learning by building, sharing knowledge and collaborating with the technology community.
-
-## Collaboration
-
-Contributions, ideas and feedback are welcome.
-Feel free to explore the repositories, open issues, suggest improvements or collaborate on projects.
+Open an issue in the repository of the project to report a problem or suggest an idea. Each project has a `CONTRIBUTING.md` that explains how to send a change.
