@@ -1,86 +1,30 @@
-![logo](./images/trimtech-logo-banner.png)
+![Kutia](../images/kutia-banner.png)
 
-🌐 Idioma: [English](README.md) | [Português do Brasil](README.pt-BR.md)
+🌐 Idioma: [English](./README.md) | [Português do Brasil](./README.pt-BR.md)
 
-A **TrimTechBR** é uma organização colaborativa no GitHub criada por **Henderson Andrade** e **Henrique Mizael** para compartilhar projetos pessoais, open source e iniciativas voltadas à comunidade técnica.
+A **Kutia** faz software para quem opera Kubernetes e Azure, a partir do que usamos todo dia em produção.
 
-O principal objetivo da TrimTechBR é construir e publicar soluções práticas com foco em arquitetura de nuvem, automação de infraestrutura, DevOps, Infrastructure as Code, observabilidade, governança e operações modernas de TI.
+[Site](https://kutia.io/) · [Blog](https://kutia.io/blog/) · [contato@kutia.io](mailto:contato@kutia.io)
 
-Esta organização é um espaço para experimentação, colaboração e compartilhamento de conhecimento, reunindo experiências reais em arquitetura de nuvem e infraestrutura.
+## Open source
 
-## Áreas de Foco
+| Projeto | O que faz |
+| --- | --- |
+| [ArgoCD Doctor](https://github.com/KutiaIO/argocd-doctor) | Descobre por que o seu Argo CD está lento, com a evidência e uma sugestão de correção. [Documentação](https://kutiaio.github.io/argocd-doctor/) |
+| [Azure Estate Report](https://github.com/KutiaIO/azure-estate-report) | Documenta todo o seu ambiente Azure em um relatório offline, com Excel e PDF. [Documentação](https://kutiaio.github.io/azure-estate-report/pt/) |
+| [Azure Observability Report](https://github.com/KutiaIO/azure-observability-report) | Mostra quais recursos e máquinas do Azure não enviam logs nem métricas. [Documentação](https://kutiaio.github.io/azure-observability-report/pt/) |
 
-- Microsoft Azure
-- Arquitetura de Nuvem
-- Infrastructure as Code
-- DevOps e CI/CD
-- Terraform e Terragrunt
-- Automação com PowerShell
-- Bicep e ARM Templates
-- Kubernetes e GitOps
-- Práticas multi-cloud
-- Microsoft 365 e operações em nuvem
-- Observabilidade e governança
+Eles só leem o seu ambiente, usam o acesso que você já tem e não têm telemetria.
 
-## Projetos
+## Kockpit
 
-Os repositórios desta organização normalmente são focados em:
+O [Kockpit](https://kutia.io/kockpit/) é a nossa IDE desktop para Kubernetes. Mostra o cluster em hierarquias fáceis de ler e diz de onde veio cada objeto. É grátis para começar.
 
-- scripts de automação para Azure
-- exemplos de Infrastructure as Code
-- utilitários para governança em nuvem
-- ferramentas de observabilidade e monitoração
-- templates de pipelines DevOps
-- implementações de referência de arquitetura
-- laboratórios técnicos e soluções de prova de conceito
+## Quem somos
 
-## Sobre Nós
+- **Henderson Andrade** ([@hendersonandrade](https://github.com/hendersonandrade)): Microsoft Azure, DevOps, infraestrutura como código, Microsoft 365 e automação com PowerShell.
+- **Henrique Mizael** ([@hmizael](https://github.com/hmizael)): cloud, DevOps, Kubernetes, GitOps e infraestrutura como código.
 
-### Henderson Andrade
+## Participe
 
-Arquiteto de nuvem e Engenheiro de Nuvem com foco em Microsoft Azure, DevOps, Infrastructure as Code, Terraform, Microsoft 365 e automação.
-Henderson tem interesse em colaborar em projetos relacionados a scripts PowerShell, ARM Templates, Terraform, pipelines, Bicep e arquitetura de soluções em nuvem.
-
-- GitHub: [@hendersonandrade](https://github.com/hendersonandrade)
-- Azure DevOps: [dev.azure.com/hendersonandrade](https://dev.azure.com/hendersonandrade/)
-- Email / Microsoft Teams: hendersonandrade@outlook.com.br
-
-### Henrique Mizael
-
-Arquiteto de Cloud e Infraestrutura baseado em Brasília, Brasil.
-Henrique está em constante aprendizado, atualmente com foco em Kubernetes, GitOps, Infrastructure as Code, ambientes multi-cloud e práticas modernas de infraestrutura.
-Ele está aberto a colaborar em projetos de Infrastructure as Code.
-
-- GitHub: [@hmizael](https://github.com/hmizael)
-- Email: hmizael@gmail.com
-
-## Skills e Tecnologias
-
-Algumas das tecnologias e ferramentas com as quais trabalhamos incluem:
-
-- Azure
-- Terraform
-- Terragrunt
-- PowerShell
-- Ansible
-- Docker
-- Git
-- Kubernetes
-- GitOps
-- Office 365
-- Exchange Server
-- Skype for Business
-- Azure DevOps
-- pipelines CI/CD
-- Bicep
-- ARM Templates
-
-## Propósito
-
-A TrimTechBR foi criada para compartilhar conteúdo técnico prático, soluções reutilizáveis e exemplos baseados em cenários reais que possam ajudar cloud engineers, arquitetos, profissionais DevOps e times de infraestrutura.
-Acreditamos no aprendizado por meio da prática, no compartilhamento de conhecimento e na colaboração com a comunidade de tecnologia.
-
-## Colaboração
-
-Contribuições, ideias e feedbacks são bem-vindos.
-Fique à vontade para explorar os repositórios, abrir issues, sugerir melhorias ou colaborar nos projetos.
+Abra uma issue no repositório do projeto para relatar um problema ou sugerir uma ideia. Cada projeto tem um `CONTRIBUTING.md` que explica como enviar uma mudança.
