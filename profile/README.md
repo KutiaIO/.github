@@ -11,8 +11,8 @@
 | Project | What it does |
 | --- | --- |
 | [ArgoCD Doctor](https://github.com/KutiaIO/argocd-doctor) | Finds out why your Argo CD is slow, with the evidence and a suggested fix. [Docs](https://kutiaio.github.io/argocd-doctor/) |
-| [Azure Estate Report](https://github.com/KutiaIO/azure-estate-report) | Documents your whole Azure environment in one offline report, with Excel and PDF. [Docs](https://kutiaio.github.io/azure-estate-report/) |
-| [Azure Observability Report](https://github.com/KutiaIO/azure-observability-report) | Shows which Azure resources and machines send no logs or metrics. [Docs](https://kutiaio.github.io/azure-observability-report/) |
+| [Azure Estate Report](https://github.com/KutiaIO/azure-estate-report) | Documents your whole Azure environment in one offline report, with Excel and PDF. [Docs](https://kutia.io/azure-estate-report/) |
+| [Azure Observability Report](https://github.com/KutiaIO/azure-observability-report) | Shows which Azure resources and machines send no logs or metrics. [Docs](https://kutia.io/azure-observability-report/) |
 
 They only read your environment, use the access that you already have, and have no telemetry.
 

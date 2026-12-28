@@ -11,8 +11,8 @@ A **Kutia** faz software para quem opera Kubernetes e Azure, a partir do que usa
 | Projeto | O que faz |
 | --- | --- |
 | [ArgoCD Doctor](https://github.com/KutiaIO/argocd-doctor) | Descobre por que o seu Argo CD está lento, com a evidência e uma sugestão de correção. [Documentação](https://kutiaio.github.io/argocd-doctor/) |
-| [Azure Estate Report](https://github.com/KutiaIO/azure-estate-report) | Documenta todo o seu ambiente Azure em um relatório offline, com Excel e PDF. [Documentação](https://kutiaio.github.io/azure-estate-report/pt/) |
-| [Azure Observability Report](https://github.com/KutiaIO/azure-observability-report) | Mostra quais recursos e máquinas do Azure não enviam logs nem métricas. [Documentação](https://kutiaio.github.io/azure-observability-report/pt/) |
+| [Azure Estate Report](https://github.com/KutiaIO/azure-estate-report) | Documenta todo o seu ambiente Azure em um relatório offline, com Excel e PDF. [Documentação](https://kutia.io/azure-estate-report/pt/) |
+| [Azure Observability Report](https://github.com/KutiaIO/azure-observability-report) | Mostra quais recursos e máquinas do Azure não enviam logs nem métricas. [Documentação](https://kutia.io/azure-observability-report/pt/) |
 
 Eles só leem o seu ambiente, usam o acesso que você já tem e não têm telemetria.
 
